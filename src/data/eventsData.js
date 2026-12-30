@@ -78,6 +78,7 @@ export const eventsData = [
     description:
       'Four sessions and a final ideathon where ten teams pitched working MVPs to industry judges. Winners: ByteForce, VR Force and TrojanHex.',
     category: 'Learning series',
+    websiteUrl: 'https://www.beautyofcloud.com/',
   },
   {
     id: 'career-gateway-1',
@@ -96,6 +97,7 @@ export const eventsData = [
     description:
       '645 registrants (600 university and 45 school students), 60+ volunteers, 12 partners and sponsors. 31 of 35 finalist university teams competed in a 24-hour final.',
     category: 'Competition',
+    websiteUrl: 'https://www.japuraxtreme.lk/',
   },
   {
     id: 'industry-200',
