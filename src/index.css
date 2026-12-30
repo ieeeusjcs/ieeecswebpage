@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palette as space-separated RGB channels (enables Tailwind opacity modifiers). */
+:root {
+  --ink: 16 32 58;          /* #10203a */
+  --muted: 74 90 115;       /* #4a5a73 */
+  --paper: 246 248 251;     /* #f6f8fb */
+  --card: 255 255 255;      /* #ffffff */
+  --line: 213 221 233;      /* #d5dde9 */
+  --ieee-blue: 0 98 155;    /* #00629b */
+  --ieee-amber: 184 110 0;  /* #b86e00 */
+  --tint: 230 240 247;      /* #e6f0f7 */
+  color-scheme: light;
+}
+
+.dark {
+  --ink: 232 238 248;       /* #e8eef8 */
+  --muted: 169 182 203;     /* #a9b6cb */
+  --paper: 13 22 38;        /* #0d1626 */
+  --card: 20 32 54;         /* #142036 */
+  --line: 42 58 86;         /* #2a3a56 */
+  --ieee-blue: 107 184 232; /* #6bb8e8 */
+  --ieee-amber: 242 180 65; /* #f2b441 */
+  --tint: 23 48 74;         /* #17304a */
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading;
+}
+
+/* Visible amber focus outline for keyboard users */
+:focus-visible {
+  outline: 3px solid rgb(var(--ieee-amber));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
